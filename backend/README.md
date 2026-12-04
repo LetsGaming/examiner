@@ -35,7 +35,7 @@ Nutzer können in den App-Einstellungen ihren eigenen Key hinterlegen (hat immer
 
 ## Voraussetzungen
 
-- Node.js ≥ 20
+- Node.js ≥ 22.18
 - Schreibrechte im Projektverzeichnis (für `data/` SQLite-Datei und Uploads)
 
 ## Projektstruktur

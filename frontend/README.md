@@ -18,7 +18,7 @@ npm run build
 
 ## Voraussetzungen
 
-- Node.js ≥ 18
+- Node.js ≥ 22.18
 - Das Backend läuft auf `http://localhost:8031` (konfigurierbar in `vite.config.ts`)
 
 ## Projektstruktur

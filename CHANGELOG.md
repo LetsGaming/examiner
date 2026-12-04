@@ -26,3 +26,8 @@ Vue frontend.
 ### Changed
 
 - Node.js 22.18 or newer is required. CI and the Docker images use Node.js 22.
+
+### Security
+
+- Updated dependencies. `npm audit` reports no known vulnerabilities for backend
+  and frontend.
